@@ -1,0 +1,118 @@
+@media(max-width:624px) {
+
+    body{
+        height: 1050px;
+        display: flex;
+        justify-content: center;
+        width: 300px;
+        gap: 5px;
+        flex-direction: column;
+        gap: 210px;
+        margin-top: -370px;
+        margin-left: 10px;
+    }
+
+    .selecionar-personagem{
+    gap: 30px;
+}
+
+    .personagens{
+    max-width: 250px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+    .logo{
+    width: 200px;
+    margin-top: -30px;
+    margin-bottom: -40px;
+}
+
+    .personagens .img{
+    width: 40px;
+    border-radius: 50px;
+    border: 2px solid #fff;
+    transition: .6s ease-in-out;
+}
+
+    .personagens .img.p1{
+    width: 40px;
+    border-radius: 30px;
+}
+
+    .personagens .img:hover{
+    border: 2px solid red;
+}
+
+    .persona .img{
+    height: 300px;
+}
+
+    .imagem .persona{
+    display: none; 
+}
+
+    .imagem .img{
+    height: 270px;
+}
+
+    .personagem{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    justify-content: center;
+    opacity: 0;
+    gap: 40px;
+}
+
+    .personagem.visible{
+    opacity: 1;
+}
+
+    .informacao .nome{
+    font-size: 30px;
+    }
+
+
+
+}
+
+@media(min-width:625px) and (max-width:1200px) {
+    body{
+        height: 1300px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        width: 300px;
+        gap: 300px;
+        margin-left: 250px;
+    }
+
+    .logo{
+        margin-top: -700px;
+    }
+
+    .personagens{
+    max-width: 400px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+ .personagens .img{
+    width: 70px;
+    border-radius: 50px;
+    border: 2px solid #fff;
+}
+
+.personagens .img.p1{
+    width: 70px;
+    border-radius: 50px;
+}
+
+    .imagem .persona{
+    display: none; 
+}
+
+    
+}
